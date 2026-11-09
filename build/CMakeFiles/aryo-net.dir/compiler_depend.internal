@@ -308,8 +308,8 @@ CMakeFiles/aryo-net.dir/tools/aryo_net/main.cpp.o
  /usr/local/include/sentinel/fs/PathResolver.hpp
 
 aryo-net
- /lib/libopenvino.so.2400
  /lib64/ld-linux-x86-64.so.2
+ /opt/sentinel-soc/lib/libopenvino.so.2400
  /usr/lib/x86_64-linux-gnu/Scrt1.o
  /usr/lib/x86_64-linux-gnu/crti.o
  /usr/lib/x86_64-linux-gnu/crtn.o

@@ -306,8 +306,8 @@ CMakeFiles/aryo-net.dir/tools/aryo_net/main.cpp.o: /home/kami/net-guard/tools/ar
   /usr/local/include/sentinel/fs/ObjectClass.hpp \
   /usr/local/include/sentinel/fs/PathResolver.hpp
 
-aryo-net: /lib/libopenvino.so.2400 \
-  /lib64/ld-linux-x86-64.so.2 \
+aryo-net: /lib64/ld-linux-x86-64.so.2 \
+  /opt/sentinel-soc/lib/libopenvino.so.2400 \
   /usr/lib/x86_64-linux-gnu/Scrt1.o \
   /usr/lib/x86_64-linux-gnu/crti.o \
   /usr/lib/x86_64-linux-gnu/crtn.o \
@@ -706,8 +706,6 @@ CMakeFiles/aryo-net.dir/tools/aryo_net/main.cpp.o:
 
 /usr/include/c++/15/bits/nested_exception.h:
 
-/lib/libopenvino.so.2400:
-
 /usr/include/c++/15/bits/basic_ios.tcc:
 
 /usr/include/x86_64-linux-gnu/bits/local_lim.h:
@@ -991,6 +989,8 @@ libnet_guard.so:
 /usr/include/c++/15/bits/functexcept.h:
 
 /usr/include/x86_64-linux-gnu/bits/types/error_t.h:
+
+/opt/sentinel-soc/lib/libopenvino.so.2400:
 
 /usr/include/x86_64-linux-gnu/bits/types/locale_t.h:
 

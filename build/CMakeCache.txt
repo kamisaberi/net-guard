@@ -279,6 +279,9 @@ PKG_CONFIG_EXECUTABLE:FILEPATH=/usr/bin/pkg-config
 //Path to a library.
 SENTINELFS_LIB:FILEPATH=/usr/local/lib/libsentinelfs.so
 
+//The directory containing a CMake configuration file for SentinelCenturyPillars.
+SentinelCenturyPillars_DIR:PATH=/usr/local/lib/cmake/SentinelCenturyPillars
+
 //Path to a library.
 XINFER_LIB:FILEPATH=/usr/local/lib/libxinfer.so
 

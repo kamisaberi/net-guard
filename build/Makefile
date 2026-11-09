@@ -340,6 +340,19 @@ test_net_tier1_tier2_pipeline/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_net_tier1_tier2_pipeline.dir/build.make CMakeFiles/test_net_tier1_tier2_pipeline.dir/build
 .PHONY : test_net_tier1_tier2_pipeline/fast
 
+#=============================================================================
+# Target rules for targets named test_century_dispatch
+
+# Build rule for target.
+test_century_dispatch: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_century_dispatch
+.PHONY : test_century_dispatch
+
+# fast build rule for target.
+test_century_dispatch/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_century_dispatch.dir/build.make CMakeFiles/test_century_dispatch.dir/build
+.PHONY : test_century_dispatch/fast
+
 benchmarks/bench_latency.o: benchmarks/bench_latency.cpp.o
 .PHONY : benchmarks/bench_latency.o
 
@@ -607,6 +620,30 @@ src/protocols/pqc_tls.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/net_guard_static.dir/build.make CMakeFiles/net_guard_static.dir/src/protocols/pqc_tls.cpp.s
 .PHONY : src/protocols/pqc_tls.cpp.s
 
+tests/test_century_dispatch.o: tests/test_century_dispatch.cpp.o
+.PHONY : tests/test_century_dispatch.o
+
+# target to build an object file
+tests/test_century_dispatch.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_century_dispatch.dir/build.make CMakeFiles/test_century_dispatch.dir/tests/test_century_dispatch.cpp.o
+.PHONY : tests/test_century_dispatch.cpp.o
+
+tests/test_century_dispatch.i: tests/test_century_dispatch.cpp.i
+.PHONY : tests/test_century_dispatch.i
+
+# target to preprocess a source file
+tests/test_century_dispatch.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_century_dispatch.dir/build.make CMakeFiles/test_century_dispatch.dir/tests/test_century_dispatch.cpp.i
+.PHONY : tests/test_century_dispatch.cpp.i
+
+tests/test_century_dispatch.s: tests/test_century_dispatch.cpp.s
+.PHONY : tests/test_century_dispatch.s
+
+# target to generate assembly for a file
+tests/test_century_dispatch.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_century_dispatch.dir/build.make CMakeFiles/test_century_dispatch.dir/tests/test_century_dispatch.cpp.s
+.PHONY : tests/test_century_dispatch.cpp.s
+
 tests/test_goose_l2.o: tests/test_goose_l2.cpp.o
 .PHONY : tests/test_goose_l2.o
 
@@ -866,6 +903,7 @@ help:
 	@echo "... net_guard"
 	@echo "... net_guard_dissector_plugin"
 	@echo "... net_guard_static"
+	@echo "... test_century_dispatch"
 	@echo "... test_goose_l2"
 	@echo "... test_gtpu_dual_header_c1"
 	@echo "... test_gtpu_slice"
@@ -903,6 +941,9 @@ help:
 	@echo "... src/protocols/pqc_tls.o"
 	@echo "... src/protocols/pqc_tls.i"
 	@echo "... src/protocols/pqc_tls.s"
+	@echo "... tests/test_century_dispatch.o"
+	@echo "... tests/test_century_dispatch.i"
+	@echo "... tests/test_century_dispatch.s"
 	@echo "... tests/test_goose_l2.o"
 	@echo "... tests/test_goose_l2.i"
 	@echo "... tests/test_goose_l2.s"

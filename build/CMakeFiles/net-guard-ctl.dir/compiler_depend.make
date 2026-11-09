@@ -272,8 +272,8 @@ CMakeFiles/net-guard-ctl.dir/tools/net_guard_ctl/main.cpp.o: /home/kami/net-guar
   /usr/lib/gcc/x86_64-linux-gnu/15/include/stdint.h \
   /usr/lib/gcc/x86_64-linux-gnu/15/include/syslimits.h
 
-net-guard-ctl: /lib/libopenvino.so.2400 \
-  /lib64/ld-linux-x86-64.so.2 \
+net-guard-ctl: /lib64/ld-linux-x86-64.so.2 \
+  /opt/sentinel-soc/lib/libopenvino.so.2400 \
   /usr/lib/x86_64-linux-gnu/Scrt1.o \
   /usr/lib/x86_64-linux-gnu/crti.o \
   /usr/lib/x86_64-linux-gnu/crtn.o \
@@ -631,8 +631,6 @@ net-guard-ctl: /lib/libopenvino.so.2400 \
 
 /home/kami/net-guard/include/net_guard/protocols/pqc_tls.hpp:
 
-/lib/libopenvino.so.2400:
-
 /usr/include/c++/15/bits/basic_ios.tcc:
 
 /usr/include/c++/15/streambuf:
@@ -848,6 +846,8 @@ CMakeFiles/net-guard-ctl.dir/tools/net_guard_ctl/main.cpp.o:
 /usr/include/c++/15/bits/functexcept.h:
 
 /usr/include/x86_64-linux-gnu/bits/types/error_t.h:
+
+/opt/sentinel-soc/lib/libopenvino.so.2400:
 
 /usr/include/x86_64-linux-gnu/bits/types/locale_t.h:
 

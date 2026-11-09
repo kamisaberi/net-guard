@@ -363,8 +363,8 @@ CMakeFiles/test_net_tier1_tier2_pipeline.dir/tests/test_net_tier1_tier2_pipeline
   /usr/local/include/xinfer/tensor.hpp \
   /usr/local/include/xinfer/xinfer.hpp
 
-test_net_tier1_tier2_pipeline: /lib/libopenvino.so.2400 \
-  /lib64/ld-linux-x86-64.so.2 \
+test_net_tier1_tier2_pipeline: /lib64/ld-linux-x86-64.so.2 \
+  /opt/sentinel-soc/lib/libopenvino.so.2400 \
   /usr/lib/x86_64-linux-gnu/Scrt1.o \
   /usr/lib/x86_64-linux-gnu/crti.o \
   /usr/lib/x86_64-linux-gnu/crtn.o \
@@ -494,6 +494,8 @@ test_net_tier1_tier2_pipeline: /lib/libopenvino.so.2400 \
 /usr/include/x86_64-linux-gnu/bits/types/struct_itimerspec.h:
 
 /usr/include/x86_64-linux-gnu/bits/types/mbstate_t.h:
+
+/opt/sentinel-soc/lib/libopenvino.so.2400:
 
 /usr/include/x86_64-linux-gnu/bits/types/locale_t.h:
 
@@ -856,8 +858,6 @@ CMakeFiles/test_net_tier1_tier2_pipeline.dir/tests/test_net_tier1_tier2_pipeline
 /usr/include/linux/sched/types.h:
 
 /usr/include/c++/15/bits/nested_exception.h:
-
-/lib/libopenvino.so.2400:
 
 /usr/include/c++/15/bits/basic_ios.tcc:
 
