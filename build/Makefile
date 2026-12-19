@@ -263,6 +263,19 @@ test_gtpu_slice/fast:
 .PHONY : test_gtpu_slice/fast
 
 #=============================================================================
+# Target rules for targets named test_gtpu_dual_header_c1
+
+# Build rule for target.
+test_gtpu_dual_header_c1: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_gtpu_dual_header_c1
+.PHONY : test_gtpu_dual_header_c1
+
+# fast build rule for target.
+test_gtpu_dual_header_c1/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_gtpu_dual_header_c1.dir/build.make CMakeFiles/test_gtpu_dual_header_c1.dir/build
+.PHONY : test_gtpu_dual_header_c1/fast
+
+#=============================================================================
 # Target rules for targets named test_goose_l2
 
 # Build rule for target.
@@ -618,6 +631,30 @@ tests/test_goose_l2.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_goose_l2.dir/build.make CMakeFiles/test_goose_l2.dir/tests/test_goose_l2.cpp.s
 .PHONY : tests/test_goose_l2.cpp.s
 
+tests/test_gtpu_dual_header_c1.o: tests/test_gtpu_dual_header_c1.cpp.o
+.PHONY : tests/test_gtpu_dual_header_c1.o
+
+# target to build an object file
+tests/test_gtpu_dual_header_c1.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_gtpu_dual_header_c1.dir/build.make CMakeFiles/test_gtpu_dual_header_c1.dir/tests/test_gtpu_dual_header_c1.cpp.o
+.PHONY : tests/test_gtpu_dual_header_c1.cpp.o
+
+tests/test_gtpu_dual_header_c1.i: tests/test_gtpu_dual_header_c1.cpp.i
+.PHONY : tests/test_gtpu_dual_header_c1.i
+
+# target to preprocess a source file
+tests/test_gtpu_dual_header_c1.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_gtpu_dual_header_c1.dir/build.make CMakeFiles/test_gtpu_dual_header_c1.dir/tests/test_gtpu_dual_header_c1.cpp.i
+.PHONY : tests/test_gtpu_dual_header_c1.cpp.i
+
+tests/test_gtpu_dual_header_c1.s: tests/test_gtpu_dual_header_c1.cpp.s
+.PHONY : tests/test_gtpu_dual_header_c1.s
+
+# target to generate assembly for a file
+tests/test_gtpu_dual_header_c1.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_gtpu_dual_header_c1.dir/build.make CMakeFiles/test_gtpu_dual_header_c1.dir/tests/test_gtpu_dual_header_c1.cpp.s
+.PHONY : tests/test_gtpu_dual_header_c1.cpp.s
+
 tests/test_gtpu_slice.o: tests/test_gtpu_slice.cpp.o
 .PHONY : tests/test_gtpu_slice.o
 
@@ -830,6 +867,7 @@ help:
 	@echo "... net_guard_dissector_plugin"
 	@echo "... net_guard_static"
 	@echo "... test_goose_l2"
+	@echo "... test_gtpu_dual_header_c1"
 	@echo "... test_gtpu_slice"
 	@echo "... test_itch_oran_pqc"
 	@echo "... test_net_tier1_tier2_pipeline"
@@ -868,6 +906,9 @@ help:
 	@echo "... tests/test_goose_l2.o"
 	@echo "... tests/test_goose_l2.i"
 	@echo "... tests/test_goose_l2.s"
+	@echo "... tests/test_gtpu_dual_header_c1.o"
+	@echo "... tests/test_gtpu_dual_header_c1.i"
+	@echo "... tests/test_gtpu_dual_header_c1.s"
 	@echo "... tests/test_gtpu_slice.o"
 	@echo "... tests/test_gtpu_slice.i"
 	@echo "... tests/test_gtpu_slice.s"

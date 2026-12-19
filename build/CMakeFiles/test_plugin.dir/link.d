@@ -38,7 +38,7 @@ test_plugin: \
   /usr/lib/x86_64-linux-gnu/libxdp.so.1 \
   /usr/lib/x86_64-linux-gnu/libsqlite3.so.0 \
   /usr/lib/x86_64-linux-gnu/libcrypto.so \
-  /lib/libopenvino.so.2400 \
+  /opt/sentinel-soc/lib/libopenvino.so.2400 \
   /usr/lib/x86_64-linux-gnu/libm.so.6 \
   /lib64/ld-linux-x86-64.so.2 \
   /usr/lib/x86_64-linux-gnu/libelf.so.1 \
@@ -124,7 +124,7 @@ libnet_guard.so:
 
 /usr/lib/x86_64-linux-gnu/libcrypto.so:
 
-/lib/libopenvino.so.2400:
+/opt/sentinel-soc/lib/libopenvino.so.2400:
 
 /usr/lib/x86_64-linux-gnu/libm.so.6:
 

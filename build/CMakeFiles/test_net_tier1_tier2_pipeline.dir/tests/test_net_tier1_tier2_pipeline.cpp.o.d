@@ -198,7 +198,7 @@ CMakeFiles/test_net_tier1_tier2_pipeline.dir/tests/test_net_tier1_tier2_pipeline
  /usr/include/c++/15/bits/stl_vector.h \
  /usr/include/c++/15/bits/stl_bvector.h \
  /usr/include/c++/15/bits/vector.tcc \
- /home/kami/blackbox-sentinel/include/sentinel/sdk/abi.hpp \
+ /home/kami/net-guard/../blackbox-sentinel/include/sentinel/sdk/abi.hpp \
  /usr/local/include/xinfer/xinfer.hpp \
  /usr/local/include/xinfer/export.hpp \
  /usr/local/include/xinfer/target.hpp \

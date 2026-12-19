@@ -1,7 +1,8 @@
-TestGtpuSlice 4 0.00113128
-TestGooseL2 4 0.000992968
-TestItchOranPqc 4 0.00107738
-TestSentinelPlugin 4 0.00109483
-TestNetTier1Tier2Pipeline 4 0.00950367
-TestPqcMlKem 1 0.00400442
+TestGtpuSlice 5 0.000713378
+TestGooseL2 5 0.000668002
+TestItchOranPqc 5 0.000591996
+TestSentinelPlugin 5 0.000625857
+TestNetTier1Tier2Pipeline 5 0.00551015
+TestPqcMlKem 2 0.00161565
+TestGtpuDualHeaderC1 1 0.00388042
 ---
