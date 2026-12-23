@@ -35,12 +35,14 @@ include_directories(
 
 find_package(Threads REQUIRED)
 find_package(OpenSSL REQUIRED)
+find_package(SentinelCenturyPillars QUIET PATHS /usr/local/lib/cmake/SentinelCenturyPillars)
 find_library(BLACKBOX_LIB blackbox REQUIRED PATHS /usr/local/lib /usr/lib)
 find_library(XINFER_LIB xinfer REQUIRED PATHS /usr/local/lib /usr/lib)
 find_library(SENTINELFS_LIB sentinelfs REQUIRED PATHS /usr/local/lib /usr/lib)
 
 message(STATUS "[net-guard] Linked Blackbox Essential: ${BLACKBOX_LIB}")
 message(STATUS "[net-guard] Linked Xinfer Essential:   ${XINFER_LIB}")
+message(STATUS "[net-guard] Century Pillars SDK Found: ${SentinelCenturyPillars_FOUND}")
 
 set(LIB_SOURCES
     src/core/tsc_clock.cpp
@@ -118,6 +120,14 @@ target_link_libraries(net_guard_dissector_plugin PRIVATE
     ${XINFER_LIB}
     -Wl,--as-needed
 )
+if(SentinelCenturyPillars_FOUND)
+    target_link_libraries(net_guard_dissector_plugin PRIVATE
+        SentinelCenturyPillars::sentinel_century_pillars
+    )
+    target_compile_definitions(net_guard_dissector_plugin PRIVATE
+        SENTINEL_HAS_CENTURY_PILLARS=1
+    )
+endif()
 set_target_properties(net_guard_dissector_plugin PROPERTIES
     PREFIX ""
     OUTPUT_NAME "net_guard_dissector_plugin"
@@ -175,6 +185,20 @@ target_link_libraries(test_net_tier1_tier2_pipeline PRIVATE
     ${CMAKE_DL_LIBS}
 )
 add_test(NAME TestNetTier1Tier2Pipeline COMMAND test_net_tier1_tier2_pipeline)
+
+if(SentinelCenturyPillars_FOUND)
+    add_executable(test_century_dispatch tests/test_century_dispatch.cpp)
+    add_dependencies(test_century_dispatch net_guard_dissector_plugin)
+    target_compile_definitions(test_century_dispatch PRIVATE
+        SENTINEL_PLUGIN_PATH="$<TARGET_FILE:net_guard_dissector_plugin>"
+    )
+    target_link_libraries(test_century_dispatch PRIVATE
+        net_guard
+        SentinelCenturyPillars::sentinel_century_pillars
+        ${CMAKE_DL_LIBS}
+    )
+    add_test(NAME TestCenturyDispatchNet COMMAND test_century_dispatch)
+endif()
 
 install(TARGETS net_guard net_guard_static net-guard-ctl aryo-net net_guard_dissector_plugin
     EXPORT NetGuardTargets
