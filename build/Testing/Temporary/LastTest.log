@@ -1,148 +1,19 @@
-Start testing: Dec 23 15:08 +0330
+Start testing: Dec 24 14:32 +0330
 ----------------------------------------------------------
-1/8 Testing: TestGtpuSlice
-1/8 Test: TestGtpuSlice
-Command: "/home/kami/net-guard/build/test_gtpu_slice"
-Directory: /home/kami/net-guard/build
-"TestGtpuSlice" start time: Dec 23 15:08 +0330
-Output:
-----------------------------------------------------------
-[TEST] 3GPP 5G GTP-U Slice-Hopping & TEID Enforcement... PASSED
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"TestGtpuSlice" end time: Dec 23 15:08 +0330
-"TestGtpuSlice" time elapsed: 00:00:00
-----------------------------------------------------------
-
-2/8 Testing: TestGtpuDualHeaderC1
-2/8 Test: TestGtpuDualHeaderC1
-Command: "/home/kami/net-guard/build/test_gtpu_dual_header_c1"
-Directory: /home/kami/net-guard/build
-"TestGtpuDualHeaderC1" start time: Dec 23 15:08 +0330
-Output:
-----------------------------------------------------------
-========================================================
-  NET-GUARD PACKAGE C1 GTP-U DUAL-HEADER TEST SUITE
-========================================================
-[PASS] Package C1: 3GPP TS 29.281 QFI extension chains, inner IPv4/IPv6 OT slice-hopping, length checks & GOOSE overflow safety verified.
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"TestGtpuDualHeaderC1" end time: Dec 23 15:08 +0330
-"TestGtpuDualHeaderC1" time elapsed: 00:00:00
-----------------------------------------------------------
-
-3/8 Testing: TestGooseL2
-3/8 Test: TestGooseL2
-Command: "/home/kami/net-guard/build/test_goose_l2"
-Directory: /home/kami/net-guard/build
-"TestGooseL2" start time: Dec 23 15:08 +0330
-Output:
-----------------------------------------------------------
-[TEST] Non-IP Layer-2 IEC 61850 GOOSE & SV Anti-Spoof... PASSED
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"TestGooseL2" end time: Dec 23 15:08 +0330
-"TestGooseL2" time elapsed: 00:00:00
-----------------------------------------------------------
-
-4/8 Testing: TestItchOranPqc
-4/8 Test: TestItchOranPqc
-Command: "/home/kami/net-guard/build/test_itch_oran_pqc"
-Directory: /home/kami/net-guard/build
-"TestItchOranPqc" start time: Dec 23 15:08 +0330
-Output:
-----------------------------------------------------------
-[TEST] ITCH Pre-Trade Collar, O-RAN E2 & PQC TLS 1.3... PASSED
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"TestItchOranPqc" end time: Dec 23 15:08 +0330
-"TestItchOranPqc" time elapsed: 00:00:00
-----------------------------------------------------------
-
-5/8 Testing: TestPqcMlKem
-5/8 Test: TestPqcMlKem
-Command: "/home/kami/net-guard/build/test_pqc_mlkem"
-Directory: /home/kami/net-guard/build
-"TestPqcMlKem" start time: Dec 23 15:08 +0330
-Output:
-----------------------------------------------------------
-[TEST] Native OpenSSL 3.5 FIPS 203 ML-KEM-768 Encap/Decap & Implicit Rejection...
-  [+] ML-KEM-768 Ciphertext: 0 B | Secret: 0 B | Encap: 0 us | Decap: 0 us -> PASSED
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"TestPqcMlKem" end time: Dec 23 15:08 +0330
-"TestPqcMlKem" time elapsed: 00:00:00
-----------------------------------------------------------
-
-6/8 Testing: TestSentinelPlugin
-6/8 Test: TestSentinelPlugin
-Command: "/home/kami/net-guard/build/test_plugin"
-Directory: /home/kami/net-guard/build
-"TestSentinelPlugin" start time: Dec 23 15:08 +0330
-Output:
-----------------------------------------------------------
-[TEST] blackbox-sentinel Native Net-Guard Plugin ABI Integration...
->>> RESULT: SUCCESS (Net-Guard ABI Plugin + Non-IP L2 Verified) <<<
-<end of output>
-Test time =   0.00 sec
-----------------------------------------------------------
-Test Passed.
-"TestSentinelPlugin" end time: Dec 23 15:08 +0330
-"TestSentinelPlugin" time elapsed: 00:00:00
-----------------------------------------------------------
-
-7/8 Testing: TestNetTier1Tier2Pipeline
-7/8 Test: TestNetTier1Tier2Pipeline
-Command: "/home/kami/net-guard/build/test_net_tier1_tier2_pipeline"
-Directory: /home/kami/net-guard/build
-"TestNetTier1Tier2Pipeline" start time: Dec 23 15:08 +0330
-Output:
-----------------------------------------------------------
-================================================================================
-   NET-GUARD: TIER-1 (5G/L2/ITCH/PQC) vs TIER-2 (OPENVINO ONNX) PIPELINE TEST   
-================================================================================
-[OpenVINO Backend] Reshaped dynamic model dimensions to static batch=1.
-[OpenVINO Backend] Device 'AUTO' unavailable; falling back to 'CPU'.
-[+] Loaded ONNX Tier-2 Engine: /home/kami/net-guard/scenarios/telco_5g_fintech_grid/models/network_threat_int8.onnx
-  [1.1] 5G eMBB Slice-Hopping    -> TIER-1 KERNEL_DROP
-  [1.2] Non-IP L2 GOOSE Spoof    -> TIER-1 KERNEL_DROP
-  [1.3] ITCH Fat-Finger Order    -> TIER-1 KERNEL_DROP
-  [1.4] O-RAN Rogue xApp Control -> TIER-1 KERNEL_DROP
-  [1.5] PQC Classical Downgrade  -> TIER-1 KERNEL_DROP
-  [2.1] Tier-2 ONNX GTP-U Score  -> Nominal: 1 (PASS) | Anomaly: 1 (DROP)
->>> RESULT: SUCCESS (ALL NET-GUARD TIER-1 & TIER-2 INVARIANTS VERIFIED) <<<
-<end of output>
-Test time =   0.03 sec
-----------------------------------------------------------
-Test Passed.
-"TestNetTier1Tier2Pipeline" end time: Dec 23 15:08 +0330
-"TestNetTier1Tier2Pipeline" time elapsed: 00:00:00
-----------------------------------------------------------
-
 8/8 Testing: TestCenturyDispatchNet
 8/8 Test: TestCenturyDispatchNet
 Command: "/home/kami/net-guard/build/test_century_dispatch"
 Directory: /home/kami/net-guard/build
-"TestCenturyDispatchNet" start time: Dec 23 15:08 +0330
+"TestCenturyDispatchNet" start time: Dec 24 14:32 +0330
 Output:
 ----------------------------------------------------------
-[net-guard] Century P61 dispatch mean: 5.98973 ns/frame (sink=0)
+[net-guard] Century P61 dispatch mean: 4.93898 ns/frame (sink=0)
 <end of output>
 Test time =   0.02 sec
 ----------------------------------------------------------
 Test Passed.
-"TestCenturyDispatchNet" end time: Dec 23 15:08 +0330
+"TestCenturyDispatchNet" end time: Dec 24 14:32 +0330
 "TestCenturyDispatchNet" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Dec 23 15:08 +0330
+End testing: Dec 24 14:32 +0330
