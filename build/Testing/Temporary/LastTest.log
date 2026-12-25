@@ -1,19 +1,19 @@
-Start testing: Dec 24 14:32 +0330
+Start testing: Dec 25 19:53 +0330
 ----------------------------------------------------------
 8/8 Testing: TestCenturyDispatchNet
 8/8 Test: TestCenturyDispatchNet
 Command: "/home/kami/net-guard/build/test_century_dispatch"
 Directory: /home/kami/net-guard/build
-"TestCenturyDispatchNet" start time: Dec 24 14:32 +0330
+"TestCenturyDispatchNet" start time: Dec 25 19:53 +0330
 Output:
 ----------------------------------------------------------
-[net-guard] Century P61 dispatch mean: 4.93898 ns/frame (sink=0)
+[net-guard] Century P61 dispatch mean: 5.70508 ns/frame (sink=0)
 <end of output>
 Test time =   0.02 sec
 ----------------------------------------------------------
 Test Passed.
-"TestCenturyDispatchNet" end time: Dec 24 14:32 +0330
+"TestCenturyDispatchNet" end time: Dec 25 19:53 +0330
 "TestCenturyDispatchNet" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Dec 24 14:32 +0330
+End testing: Dec 25 19:53 +0330
