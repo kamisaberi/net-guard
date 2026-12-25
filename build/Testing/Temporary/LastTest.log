@@ -1,19 +1,187 @@
-Start testing: Dec 25 19:53 +0330
+Start testing: Dec 26 00:27 +0330
 ----------------------------------------------------------
-8/8 Testing: TestCenturyDispatchNet
-8/8 Test: TestCenturyDispatchNet
-Command: "/home/kami/net-guard/build/test_century_dispatch"
+1/10 Testing: TestGtpuSlice
+1/10 Test: TestGtpuSlice
+Command: "/home/kami/net-guard/build/test_gtpu_slice"
 Directory: /home/kami/net-guard/build
-"TestCenturyDispatchNet" start time: Dec 25 19:53 +0330
+"TestGtpuSlice" start time: Dec 26 00:27 +0330
 Output:
 ----------------------------------------------------------
-[net-guard] Century P61 dispatch mean: 5.70508 ns/frame (sink=0)
+[TEST] 3GPP 5G GTP-U Slice-Hopping & TEID Enforcement... PASSED
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"TestGtpuSlice" end time: Dec 26 00:27 +0330
+"TestGtpuSlice" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/10 Testing: TestGtpuDualHeaderC1
+2/10 Test: TestGtpuDualHeaderC1
+Command: "/home/kami/net-guard/build/test_gtpu_dual_header_c1"
+Directory: /home/kami/net-guard/build
+"TestGtpuDualHeaderC1" start time: Dec 26 00:27 +0330
+Output:
+----------------------------------------------------------
+========================================================
+  NET-GUARD PACKAGE C1 GTP-U DUAL-HEADER TEST SUITE
+========================================================
+[PASS] Package C1: 3GPP TS 29.281 QFI extension chains, inner IPv4/IPv6 OT slice-hopping, length checks & GOOSE overflow safety verified.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"TestGtpuDualHeaderC1" end time: Dec 26 00:27 +0330
+"TestGtpuDualHeaderC1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/10 Testing: TestGooseL2
+3/10 Test: TestGooseL2
+Command: "/home/kami/net-guard/build/test_goose_l2"
+Directory: /home/kami/net-guard/build
+"TestGooseL2" start time: Dec 26 00:27 +0330
+Output:
+----------------------------------------------------------
+[TEST] Non-IP Layer-2 IEC 61850 GOOSE & SV Anti-Spoof... PASSED
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"TestGooseL2" end time: Dec 26 00:27 +0330
+"TestGooseL2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/10 Testing: TestItchOranPqc
+4/10 Test: TestItchOranPqc
+Command: "/home/kami/net-guard/build/test_itch_oran_pqc"
+Directory: /home/kami/net-guard/build
+"TestItchOranPqc" start time: Dec 26 00:27 +0330
+Output:
+----------------------------------------------------------
+[TEST] ITCH Pre-Trade Collar, O-RAN E2 & PQC TLS 1.3... PASSED
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"TestItchOranPqc" end time: Dec 26 00:27 +0330
+"TestItchOranPqc" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/10 Testing: TestPqcMlKem
+5/10 Test: TestPqcMlKem
+Command: "/home/kami/net-guard/build/test_pqc_mlkem"
+Directory: /home/kami/net-guard/build
+"TestPqcMlKem" start time: Dec 26 00:27 +0330
+Output:
+----------------------------------------------------------
+[TEST] Native OpenSSL 3.5 FIPS 203 ML-KEM-768 Encap/Decap & Implicit Rejection...
+  [+] ML-KEM-768 Ciphertext: 0 B | Secret: 0 B | Encap: 0 us | Decap: 0 us -> PASSED
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"TestPqcMlKem" end time: Dec 26 00:27 +0330
+"TestPqcMlKem" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/10 Testing: TestSentinelPlugin
+6/10 Test: TestSentinelPlugin
+Command: "/home/kami/net-guard/build/test_plugin"
+Directory: /home/kami/net-guard/build
+"TestSentinelPlugin" start time: Dec 26 00:27 +0330
+Output:
+----------------------------------------------------------
+[TEST] blackbox-sentinel Native Net-Guard Plugin ABI Integration...
+>>> RESULT: SUCCESS (Net-Guard ABI Plugin + Non-IP L2 Verified) <<<
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"TestSentinelPlugin" end time: Dec 26 00:27 +0330
+"TestSentinelPlugin" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/10 Testing: TestNetTier1Tier2Pipeline
+7/10 Test: TestNetTier1Tier2Pipeline
+Command: "/home/kami/net-guard/build/test_net_tier1_tier2_pipeline"
+Directory: /home/kami/net-guard/build
+"TestNetTier1Tier2Pipeline" start time: Dec 26 00:27 +0330
+Output:
+----------------------------------------------------------
+================================================================================
+   NET-GUARD: TIER-1 (5G/L2/ITCH/PQC) vs TIER-2 (OPENVINO ONNX) PIPELINE TEST   
+================================================================================
+[OpenVINO Backend] Reshaped dynamic model dimensions to static batch=1.
+[OpenVINO Backend] Device 'AUTO' unavailable; falling back to 'CPU'.
+[+] Loaded ONNX Tier-2 Engine: /home/kami/net-guard/scenarios/telco_5g_fintech_grid/models/network_threat_int8.onnx
+  [1.1] 5G eMBB Slice-Hopping    -> TIER-1 KERNEL_DROP
+  [1.2] Non-IP L2 GOOSE Spoof    -> TIER-1 KERNEL_DROP
+  [1.3] ITCH Fat-Finger Order    -> TIER-1 KERNEL_DROP
+  [1.4] O-RAN Rogue xApp Control -> TIER-1 KERNEL_DROP
+  [1.5] PQC Classical Downgrade  -> TIER-1 KERNEL_DROP
+  [2.1] Tier-2 ONNX GTP-U Score  -> Nominal: 1 (PASS) | Anomaly: 1 (DROP)
+>>> RESULT: SUCCESS (ALL NET-GUARD TIER-1 & TIER-2 INVARIANTS VERIFIED) <<<
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"TestNetTier1Tier2Pipeline" end time: Dec 26 00:27 +0330
+"TestNetTier1Tier2Pipeline" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/10 Testing: TestCenturyDispatchNet
+8/10 Test: TestCenturyDispatchNet
+Command: "/home/kami/net-guard/build/test_century_dispatch"
+Directory: /home/kami/net-guard/build
+"TestCenturyDispatchNet" start time: Dec 26 00:27 +0330
+Output:
+----------------------------------------------------------
+[net-guard] Century P61 dispatch mean: 5.53386 ns/frame (sink=0)
 <end of output>
 Test time =   0.02 sec
 ----------------------------------------------------------
 Test Passed.
-"TestCenturyDispatchNet" end time: Dec 25 19:53 +0330
+"TestCenturyDispatchNet" end time: Dec 26 00:27 +0330
 "TestCenturyDispatchNet" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Dec 25 19:53 +0330
+9/10 Testing: TestAryoNetCentury
+9/10 Test: TestAryoNetCentury
+Command: "/home/kami/net-guard/build/aryo-net" "verify-century"
+Directory: /home/kami/net-guard/build
+"TestAryoNetCentury" start time: Dec 26 00:27 +0330
+Output:
+----------------------------------------------------------
+[aryo-net] Century P12 RK4-vs-Analytical err=3.80174e-12 -> PASS
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"TestAryoNetCentury" end time: Dec 26 00:27 +0330
+"TestAryoNetCentury" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/10 Testing: TestAryoNetOnnx
+10/10 Test: TestAryoNetOnnx
+Command: "/home/kami/net-guard/build/aryo-net" "verify-onnx"
+Directory: /home/kami/net-guard/build
+"TestAryoNetOnnx" start time: Dec 26 00:27 +0330
+Output:
+----------------------------------------------------------
+[OpenVINO Backend] Device 'AUTO' unavailable; falling back to 'CPU'.
+[aryo-net] ONNX ixp_backbone_ae.onnx | rmse_clean=0.0132313 rmse_fault=1.16921 -> PASS
+[OpenVINO Backend] Device 'AUTO' unavailable; falling back to 'CPU'.
+[aryo-net] ONNX telecom_vaccine_ae.onnx | rmse_clean=0.00799502 rmse_fault=1.19652 -> PASS
+[OpenVINO Backend] Device 'AUTO' unavailable; falling back to 'CPU'.
+[aryo-net] ONNX rtgs_pqc_ae.onnx | rmse_clean=0.00602959 rmse_fault=1.16771 -> PASS
+[OpenVINO Backend] Device 'AUTO' unavailable; falling back to 'CPU'.
+[aryo-net] ONNX p12_ptp_jitter_ae.onnx | rmse_clean=0.00544409 rmse_fault=1.03276 -> PASS
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"TestAryoNetOnnx" end time: Dec 26 00:27 +0330
+"TestAryoNetOnnx" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 26 00:27 +0330

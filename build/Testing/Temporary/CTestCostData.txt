@@ -1,9 +1,11 @@
-TestGtpuSlice 7 0.00055273
-TestGooseL2 7 0.000498971
-TestItchOranPqc 7 0.000480584
-TestSentinelPlugin 7 0.000549486
-TestNetTier1Tier2Pipeline 7 0.00386987
-TestPqcMlKem 4 0.000975305
-TestGtpuDualHeaderC1 3 0.00134818
-TestCenturyDispatchNet 7 0.00234909
+TestGtpuSlice 8 0.000591931
+TestGooseL2 8 0.000640727
+TestItchOranPqc 8 0.000449593
+TestSentinelPlugin 8 0.000762308
+TestNetTier1Tier2Pipeline 8 0.00341879
+TestPqcMlKem 5 0.000776407
+TestGtpuDualHeaderC1 4 0.00121794
+TestCenturyDispatchNet 8 0.00189693
+TestAryoNetCentury 1 0.00402865
+TestAryoNetOnnx 1 0.0460691
 ---

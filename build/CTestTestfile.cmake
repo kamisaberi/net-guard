@@ -20,3 +20,7 @@ add_test([=[TestNetTier1Tier2Pipeline]=] "/home/kami/net-guard/build/test_net_ti
 set_tests_properties([=[TestNetTier1Tier2Pipeline]=] PROPERTIES  _BACKTRACE_TRIPLES "/home/kami/net-guard/CMakeLists.txt;187;add_test;/home/kami/net-guard/CMakeLists.txt;0;")
 add_test([=[TestCenturyDispatchNet]=] "/home/kami/net-guard/build/test_century_dispatch")
 set_tests_properties([=[TestCenturyDispatchNet]=] PROPERTIES  _BACKTRACE_TRIPLES "/home/kami/net-guard/CMakeLists.txt;200;add_test;/home/kami/net-guard/CMakeLists.txt;0;")
+add_test([=[TestAryoNetCentury]=] "/home/kami/net-guard/build/aryo-net" "verify-century")
+set_tests_properties([=[TestAryoNetCentury]=] PROPERTIES  _BACKTRACE_TRIPLES "/home/kami/net-guard/CMakeLists.txt;249;add_test;/home/kami/net-guard/CMakeLists.txt;0;")
+add_test([=[TestAryoNetOnnx]=] "/home/kami/net-guard/build/aryo-net" "verify-onnx")
+set_tests_properties([=[TestAryoNetOnnx]=] PROPERTIES  _BACKTRACE_TRIPLES "/home/kami/net-guard/CMakeLists.txt;250;add_test;/home/kami/net-guard/CMakeLists.txt;0;")
