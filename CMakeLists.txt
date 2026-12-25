@@ -244,3 +244,7 @@ configure_file(
 install(FILES ${CMAKE_CURRENT_BINARY_DIR}/net_guard.pc
     DESTINATION ${CMAKE_INSTALL_LIBDIR}/pkgconfig
 )
+
+
+add_test(NAME TestAryoNetCentury COMMAND $<TARGET_FILE:aryo-net> verify-century)
+add_test(NAME TestAryoNetOnnx COMMAND $<TARGET_FILE:aryo-net> verify-onnx)
