@@ -1,10 +1,10 @@
-Start testing: Dec 26 00:27 +0330
+Start testing: Dec 31 00:23 +0330
 ----------------------------------------------------------
-1/10 Testing: TestGtpuSlice
-1/10 Test: TestGtpuSlice
+1/12 Testing: TestGtpuSlice
+1/12 Test: TestGtpuSlice
 Command: "/home/kami/net-guard/build/test_gtpu_slice"
 Directory: /home/kami/net-guard/build
-"TestGtpuSlice" start time: Dec 26 00:27 +0330
+"TestGtpuSlice" start time: Dec 31 00:23 +0330
 Output:
 ----------------------------------------------------------
 [TEST] 3GPP 5G GTP-U Slice-Hopping & TEID Enforcement... PASSED
@@ -12,15 +12,15 @@ Output:
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"TestGtpuSlice" end time: Dec 26 00:27 +0330
+"TestGtpuSlice" end time: Dec 31 00:23 +0330
 "TestGtpuSlice" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-2/10 Testing: TestGtpuDualHeaderC1
-2/10 Test: TestGtpuDualHeaderC1
+2/12 Testing: TestGtpuDualHeaderC1
+2/12 Test: TestGtpuDualHeaderC1
 Command: "/home/kami/net-guard/build/test_gtpu_dual_header_c1"
 Directory: /home/kami/net-guard/build
-"TestGtpuDualHeaderC1" start time: Dec 26 00:27 +0330
+"TestGtpuDualHeaderC1" start time: Dec 31 00:23 +0330
 Output:
 ----------------------------------------------------------
 ========================================================
@@ -31,31 +31,31 @@ Output:
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"TestGtpuDualHeaderC1" end time: Dec 26 00:27 +0330
+"TestGtpuDualHeaderC1" end time: Dec 31 00:23 +0330
 "TestGtpuDualHeaderC1" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-3/10 Testing: TestGooseL2
-3/10 Test: TestGooseL2
+3/12 Testing: TestGooseL2
+3/12 Test: TestGooseL2
 Command: "/home/kami/net-guard/build/test_goose_l2"
 Directory: /home/kami/net-guard/build
-"TestGooseL2" start time: Dec 26 00:27 +0330
+"TestGooseL2" start time: Dec 31 00:23 +0330
 Output:
 ----------------------------------------------------------
 [TEST] Non-IP Layer-2 IEC 61850 GOOSE & SV Anti-Spoof... PASSED
 <end of output>
-Test time =   0.01 sec
+Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"TestGooseL2" end time: Dec 26 00:27 +0330
+"TestGooseL2" end time: Dec 31 00:23 +0330
 "TestGooseL2" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-4/10 Testing: TestItchOranPqc
-4/10 Test: TestItchOranPqc
+4/12 Testing: TestItchOranPqc
+4/12 Test: TestItchOranPqc
 Command: "/home/kami/net-guard/build/test_itch_oran_pqc"
 Directory: /home/kami/net-guard/build
-"TestItchOranPqc" start time: Dec 26 00:27 +0330
+"TestItchOranPqc" start time: Dec 31 00:23 +0330
 Output:
 ----------------------------------------------------------
 [TEST] ITCH Pre-Trade Collar, O-RAN E2 & PQC TLS 1.3... PASSED
@@ -63,15 +63,15 @@ Output:
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"TestItchOranPqc" end time: Dec 26 00:27 +0330
+"TestItchOranPqc" end time: Dec 31 00:23 +0330
 "TestItchOranPqc" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-5/10 Testing: TestPqcMlKem
-5/10 Test: TestPqcMlKem
+5/12 Testing: TestPqcMlKem
+5/12 Test: TestPqcMlKem
 Command: "/home/kami/net-guard/build/test_pqc_mlkem"
 Directory: /home/kami/net-guard/build
-"TestPqcMlKem" start time: Dec 26 00:27 +0330
+"TestPqcMlKem" start time: Dec 31 00:23 +0330
 Output:
 ----------------------------------------------------------
 [TEST] Native OpenSSL 3.5 FIPS 203 ML-KEM-768 Encap/Decap & Implicit Rejection...
@@ -80,32 +80,32 @@ Output:
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"TestPqcMlKem" end time: Dec 26 00:27 +0330
+"TestPqcMlKem" end time: Dec 31 00:23 +0330
 "TestPqcMlKem" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-6/10 Testing: TestSentinelPlugin
-6/10 Test: TestSentinelPlugin
+6/12 Testing: TestSentinelPlugin
+6/12 Test: TestSentinelPlugin
 Command: "/home/kami/net-guard/build/test_plugin"
 Directory: /home/kami/net-guard/build
-"TestSentinelPlugin" start time: Dec 26 00:27 +0330
+"TestSentinelPlugin" start time: Dec 31 00:23 +0330
 Output:
 ----------------------------------------------------------
 [TEST] blackbox-sentinel Native Net-Guard Plugin ABI Integration...
 >>> RESULT: SUCCESS (Net-Guard ABI Plugin + Non-IP L2 Verified) <<<
 <end of output>
-Test time =   0.01 sec
+Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"TestSentinelPlugin" end time: Dec 26 00:27 +0330
+"TestSentinelPlugin" end time: Dec 31 00:23 +0330
 "TestSentinelPlugin" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-7/10 Testing: TestNetTier1Tier2Pipeline
-7/10 Test: TestNetTier1Tier2Pipeline
+7/12 Testing: TestNetTier1Tier2Pipeline
+7/12 Test: TestNetTier1Tier2Pipeline
 Command: "/home/kami/net-guard/build/test_net_tier1_tier2_pipeline"
 Directory: /home/kami/net-guard/build
-"TestNetTier1Tier2Pipeline" start time: Dec 26 00:27 +0330
+"TestNetTier1Tier2Pipeline" start time: Dec 31 00:23 +0330
 Output:
 ----------------------------------------------------------
 ================================================================================
@@ -125,31 +125,31 @@ Output:
 Test time =   0.03 sec
 ----------------------------------------------------------
 Test Passed.
-"TestNetTier1Tier2Pipeline" end time: Dec 26 00:27 +0330
+"TestNetTier1Tier2Pipeline" end time: Dec 31 00:23 +0330
 "TestNetTier1Tier2Pipeline" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-8/10 Testing: TestCenturyDispatchNet
-8/10 Test: TestCenturyDispatchNet
+8/12 Testing: TestCenturyDispatchNet
+8/12 Test: TestCenturyDispatchNet
 Command: "/home/kami/net-guard/build/test_century_dispatch"
 Directory: /home/kami/net-guard/build
-"TestCenturyDispatchNet" start time: Dec 26 00:27 +0330
+"TestCenturyDispatchNet" start time: Dec 31 00:23 +0330
 Output:
 ----------------------------------------------------------
-[net-guard] Century P61 dispatch mean: 5.53386 ns/frame (sink=0)
+[net-guard] Century P61 dispatch mean: 5.46762 ns/frame (sink=0)
 <end of output>
 Test time =   0.02 sec
 ----------------------------------------------------------
 Test Passed.
-"TestCenturyDispatchNet" end time: Dec 26 00:27 +0330
+"TestCenturyDispatchNet" end time: Dec 31 00:23 +0330
 "TestCenturyDispatchNet" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-9/10 Testing: TestAryoNetCentury
-9/10 Test: TestAryoNetCentury
+9/12 Testing: TestAryoNetCentury
+9/12 Test: TestAryoNetCentury
 Command: "/home/kami/net-guard/build/aryo-net" "verify-century"
 Directory: /home/kami/net-guard/build
-"TestAryoNetCentury" start time: Dec 26 00:27 +0330
+"TestAryoNetCentury" start time: Dec 31 00:23 +0330
 Output:
 ----------------------------------------------------------
 [aryo-net] Century P12 RK4-vs-Analytical err=3.80174e-12 -> PASS
@@ -157,15 +157,15 @@ Output:
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"TestAryoNetCentury" end time: Dec 26 00:27 +0330
+"TestAryoNetCentury" end time: Dec 31 00:23 +0330
 "TestAryoNetCentury" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-10/10 Testing: TestAryoNetOnnx
-10/10 Test: TestAryoNetOnnx
+10/12 Testing: TestAryoNetOnnx
+10/12 Test: TestAryoNetOnnx
 Command: "/home/kami/net-guard/build/aryo-net" "verify-onnx"
 Directory: /home/kami/net-guard/build
-"TestAryoNetOnnx" start time: Dec 26 00:27 +0330
+"TestAryoNetOnnx" start time: Dec 31 00:23 +0330
 Output:
 ----------------------------------------------------------
 [OpenVINO Backend] Device 'AUTO' unavailable; falling back to 'CPU'.
@@ -180,8 +180,320 @@ Output:
 Test time =   0.05 sec
 ----------------------------------------------------------
 Test Passed.
-"TestAryoNetOnnx" end time: Dec 26 00:27 +0330
+"TestAryoNetOnnx" end time: Dec 31 00:23 +0330
 "TestAryoNetOnnx" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Dec 26 00:27 +0330
+11/12 Testing: TestCbmcNetFormal
+11/12 Test: TestCbmcNetFormal
+Command: "/usr/bin/cbmc" "-DCB_FORMAL_CBMC=1" "/home/kami/net-guard/tests/formal/cbmc_net_proof.c" "--bounds-check" "--pointer-check" "--signed-overflow-check" "--unsigned-overflow-check" "--undefined-shift-check" "--unwind" "66" "--unwinding-assertions"
+Directory: /home/kami/net-guard/build
+"TestCbmcNetFormal" start time: Dec 31 00:23 +0330
+Output:
+----------------------------------------------------------
+CBMC version 6.6.0 (cbmc-6.6.0) 64-bit x86_64 linux
+Type-checking cbmc_net_proof
+Generating GOTO Program
+Adding CPROVER library (x86_64)
+Removal of function pointers and virtual functions
+Generic Property Instrumentation
+Starting Bounded Model Checking
+Passing problem to propositional reduction
+converting SSA
+Running propositional reduction
+SAT checker: instance is UNSATISFIABLE
+
+** Results:
+/home/kami/net-guard/tests/formal/cbmc_net_proof.c function be16
+[be16.pointer_dereference.1] line 37 dereference failure: pointer NULL in p[(signed long int)0]: SUCCESS
+[be16.pointer_dereference.2] line 37 dereference failure: pointer invalid in p[(signed long int)0]: SUCCESS
+[be16.pointer_dereference.3] line 37 dereference failure: deallocated dynamic object in p[(signed long int)0]: SUCCESS
+[be16.pointer_dereference.4] line 37 dereference failure: dead object in p[(signed long int)0]: SUCCESS
+[be16.pointer_dereference.5] line 37 dereference failure: pointer outside object bounds in p[(signed long int)0]: SUCCESS
+[be16.pointer_dereference.6] line 37 dereference failure: invalid integer address in p[(signed long int)0]: SUCCESS
+[be16.pointer_dereference.7] line 37 dereference failure: pointer NULL in p[(signed long int)1]: SUCCESS
+[be16.pointer_dereference.8] line 37 dereference failure: pointer invalid in p[(signed long int)1]: SUCCESS
+[be16.pointer_dereference.9] line 37 dereference failure: deallocated dynamic object in p[(signed long int)1]: SUCCESS
+[be16.pointer_dereference.10] line 37 dereference failure: dead object in p[(signed long int)1]: SUCCESS
+[be16.pointer_dereference.11] line 37 dereference failure: pointer outside object bounds in p[(signed long int)1]: SUCCESS
+[be16.pointer_dereference.12] line 37 dereference failure: invalid integer address in p[(signed long int)1]: SUCCESS
+
+/home/kami/net-guard/tests/formal/cbmc_net_proof.c function be32
+[be32.pointer_dereference.1] line 41 dereference failure: pointer NULL in p[(signed long int)0]: SUCCESS
+[be32.pointer_dereference.2] line 41 dereference failure: pointer invalid in p[(signed long int)0]: SUCCESS
+[be32.pointer_dereference.3] line 41 dereference failure: deallocated dynamic object in p[(signed long int)0]: SUCCESS
+[be32.pointer_dereference.4] line 41 dereference failure: dead object in p[(signed long int)0]: SUCCESS
+[be32.pointer_dereference.5] line 41 dereference failure: pointer outside object bounds in p[(signed long int)0]: SUCCESS
+[be32.pointer_dereference.6] line 41 dereference failure: invalid integer address in p[(signed long int)0]: SUCCESS
+[be32.pointer_dereference.7] line 41 dereference failure: pointer NULL in p[(signed long int)1]: SUCCESS
+[be32.pointer_dereference.8] line 41 dereference failure: pointer invalid in p[(signed long int)1]: SUCCESS
+[be32.pointer_dereference.9] line 41 dereference failure: deallocated dynamic object in p[(signed long int)1]: SUCCESS
+[be32.pointer_dereference.10] line 41 dereference failure: dead object in p[(signed long int)1]: SUCCESS
+[be32.pointer_dereference.11] line 41 dereference failure: pointer outside object bounds in p[(signed long int)1]: SUCCESS
+[be32.pointer_dereference.12] line 41 dereference failure: invalid integer address in p[(signed long int)1]: SUCCESS
+[be32.pointer_dereference.13] line 42 dereference failure: pointer NULL in p[(signed long int)2]: SUCCESS
+[be32.pointer_dereference.14] line 42 dereference failure: pointer invalid in p[(signed long int)2]: SUCCESS
+[be32.pointer_dereference.15] line 42 dereference failure: deallocated dynamic object in p[(signed long int)2]: SUCCESS
+[be32.pointer_dereference.16] line 42 dereference failure: dead object in p[(signed long int)2]: SUCCESS
+[be32.pointer_dereference.17] line 42 dereference failure: pointer outside object bounds in p[(signed long int)2]: SUCCESS
+[be32.pointer_dereference.18] line 42 dereference failure: invalid integer address in p[(signed long int)2]: SUCCESS
+[be32.pointer_dereference.19] line 42 dereference failure: pointer NULL in p[(signed long int)3]: SUCCESS
+[be32.pointer_dereference.20] line 42 dereference failure: pointer invalid in p[(signed long int)3]: SUCCESS
+[be32.pointer_dereference.21] line 42 dereference failure: deallocated dynamic object in p[(signed long int)3]: SUCCESS
+[be32.pointer_dereference.22] line 42 dereference failure: dead object in p[(signed long int)3]: SUCCESS
+[be32.pointer_dereference.23] line 42 dereference failure: pointer outside object bounds in p[(signed long int)3]: SUCCESS
+[be32.pointer_dereference.24] line 42 dereference failure: invalid integer address in p[(signed long int)3]: SUCCESS
+
+/home/kami/net-guard/tests/formal/cbmc_net_proof.c function main
+[main.overflow.1] line 233 arithmetic overflow on unsigned + in i + 1ul: SUCCESS
+[main.array_bounds.1] line 234 array 'buf' upper bound in buf[(signed long int)i]: SUCCESS
+[main.assertion.1] line 242 Short GTP-U frame must reject: SUCCESS
+[main.assertion.2] line 245 eMBB slice must never pass critical OT destination port: SUCCESS
+[main.overflow.2] line 255 arithmetic overflow on unsigned + in i + 1ul: SUCCESS
+[main.array_bounds.2] line 256 array 'buf2' upper bound in buf2[(signed long int)i]: SUCCESS
+[main.assertion.3] line 262 Accepted GOOSE stNum must advance monotonically within +64: SUCCESS
+[main.overflow.3] line 262 arithmetic overflow on unsigned - in gs.last_st - st0: SUCCESS
+[main.assertion.4] line 272 Accepted ITCH shares within [1, 10000]: SUCCESS
+[main.assertion.5] line 273 Accepted ITCH price within collar: SUCCESS
+[main.assertion.6] line 280 Rogue xApp RICcontrol must reject: SUCCESS
+[main.assertion.7] line 287 Short TLS record must reject: SUCCESS
+
+/home/kami/net-guard/tests/formal/cbmc_net_proof.c function verify_goose_sv
+[verify_goose_sv.pointer_dereference.1] line 162 dereference failure: pointer NULL in gs->init: SUCCESS
+[verify_goose_sv.pointer_dereference.2] line 162 dereference failure: pointer invalid in gs->init: SUCCESS
+[verify_goose_sv.pointer_dereference.3] line 162 dereference failure: deallocated dynamic object in gs->init: SUCCESS
+[verify_goose_sv.pointer_dereference.4] line 162 dereference failure: dead object in gs->init: SUCCESS
+[verify_goose_sv.pointer_dereference.5] line 162 dereference failure: pointer outside object bounds in gs->init: SUCCESS
+[verify_goose_sv.pointer_dereference.6] line 162 dereference failure: invalid integer address in gs->init: SUCCESS
+[verify_goose_sv.pointer_dereference.7] line 163 dereference failure: pointer NULL in gs->last_st: SUCCESS
+[verify_goose_sv.pointer_dereference.8] line 163 dereference failure: pointer invalid in gs->last_st: SUCCESS
+[verify_goose_sv.pointer_dereference.9] line 163 dereference failure: deallocated dynamic object in gs->last_st: SUCCESS
+[verify_goose_sv.pointer_dereference.10] line 163 dereference failure: dead object in gs->last_st: SUCCESS
+[verify_goose_sv.pointer_dereference.11] line 163 dereference failure: pointer outside object bounds in gs->last_st: SUCCESS
+[verify_goose_sv.pointer_dereference.12] line 163 dereference failure: invalid integer address in gs->last_st: SUCCESS
+[verify_goose_sv.pointer_dereference.13] line 164 dereference failure: pointer NULL in gs->last_sq: SUCCESS
+[verify_goose_sv.pointer_dereference.14] line 164 dereference failure: pointer invalid in gs->last_sq: SUCCESS
+[verify_goose_sv.pointer_dereference.15] line 164 dereference failure: deallocated dynamic object in gs->last_sq: SUCCESS
+[verify_goose_sv.pointer_dereference.16] line 164 dereference failure: dead object in gs->last_sq: SUCCESS
+[verify_goose_sv.pointer_dereference.17] line 164 dereference failure: pointer outside object bounds in gs->last_sq: SUCCESS
+[verify_goose_sv.pointer_dereference.18] line 164 dereference failure: invalid integer address in gs->last_sq: SUCCESS
+[verify_goose_sv.pointer_dereference.19] line 165 dereference failure: pointer NULL in gs->init: SUCCESS
+[verify_goose_sv.pointer_dereference.20] line 165 dereference failure: pointer invalid in gs->init: SUCCESS
+[verify_goose_sv.pointer_dereference.21] line 165 dereference failure: deallocated dynamic object in gs->init: SUCCESS
+[verify_goose_sv.pointer_dereference.22] line 165 dereference failure: dead object in gs->init: SUCCESS
+[verify_goose_sv.pointer_dereference.23] line 165 dereference failure: pointer outside object bounds in gs->init: SUCCESS
+[verify_goose_sv.pointer_dereference.24] line 165 dereference failure: invalid integer address in gs->init: SUCCESS
+[verify_goose_sv.pointer_dereference.25] line 168 dereference failure: pointer NULL in gs->last_st: SUCCESS
+[verify_goose_sv.pointer_dereference.26] line 168 dereference failure: pointer invalid in gs->last_st: SUCCESS
+[verify_goose_sv.pointer_dereference.27] line 168 dereference failure: deallocated dynamic object in gs->last_st: SUCCESS
+[verify_goose_sv.pointer_dereference.28] line 168 dereference failure: dead object in gs->last_st: SUCCESS
+[verify_goose_sv.pointer_dereference.29] line 168 dereference failure: pointer outside object bounds in gs->last_st: SUCCESS
+[verify_goose_sv.pointer_dereference.30] line 168 dereference failure: invalid integer address in gs->last_st: SUCCESS
+[verify_goose_sv.pointer_dereference.31] line 168 dereference failure: pointer NULL in gs->last_st: SUCCESS
+[verify_goose_sv.pointer_dereference.32] line 168 dereference failure: pointer invalid in gs->last_st: SUCCESS
+[verify_goose_sv.pointer_dereference.33] line 168 dereference failure: deallocated dynamic object in gs->last_st: SUCCESS
+[verify_goose_sv.pointer_dereference.34] line 168 dereference failure: dead object in gs->last_st: SUCCESS
+[verify_goose_sv.pointer_dereference.35] line 168 dereference failure: pointer outside object bounds in gs->last_st: SUCCESS
+[verify_goose_sv.pointer_dereference.36] line 168 dereference failure: invalid integer address in gs->last_st: SUCCESS
+[verify_goose_sv.pointer_dereference.37] line 168 dereference failure: pointer NULL in gs->last_sq: SUCCESS
+[verify_goose_sv.pointer_dereference.38] line 168 dereference failure: pointer invalid in gs->last_sq: SUCCESS
+[verify_goose_sv.pointer_dereference.39] line 168 dereference failure: deallocated dynamic object in gs->last_sq: SUCCESS
+[verify_goose_sv.pointer_dereference.40] line 168 dereference failure: dead object in gs->last_sq: SUCCESS
+[verify_goose_sv.pointer_dereference.41] line 168 dereference failure: pointer outside object bounds in gs->last_sq: SUCCESS
+[verify_goose_sv.pointer_dereference.42] line 168 dereference failure: invalid integer address in gs->last_sq: SUCCESS
+[verify_goose_sv.overflow.1] line 171 arithmetic overflow on unsigned - in st_num - gs->last_st: SUCCESS
+[verify_goose_sv.pointer_dereference.43] line 171 dereference failure: pointer NULL in gs->last_st: SUCCESS
+[verify_goose_sv.pointer_dereference.44] line 171 dereference failure: pointer invalid in gs->last_st: SUCCESS
+[verify_goose_sv.pointer_dereference.45] line 171 dereference failure: deallocated dynamic object in gs->last_st: SUCCESS
+[verify_goose_sv.pointer_dereference.46] line 171 dereference failure: dead object in gs->last_st: SUCCESS
+[verify_goose_sv.pointer_dereference.47] line 171 dereference failure: pointer outside object bounds in gs->last_st: SUCCESS
+[verify_goose_sv.pointer_dereference.48] line 171 dereference failure: invalid integer address in gs->last_st: SUCCESS
+[verify_goose_sv.pointer_dereference.49] line 174 dereference failure: pointer NULL in gs->last_st: SUCCESS
+[verify_goose_sv.pointer_dereference.50] line 174 dereference failure: pointer invalid in gs->last_st: SUCCESS
+[verify_goose_sv.pointer_dereference.51] line 174 dereference failure: deallocated dynamic object in gs->last_st: SUCCESS
+[verify_goose_sv.pointer_dereference.52] line 174 dereference failure: dead object in gs->last_st: SUCCESS
+[verify_goose_sv.pointer_dereference.53] line 174 dereference failure: pointer outside object bounds in gs->last_st: SUCCESS
+[verify_goose_sv.pointer_dereference.54] line 174 dereference failure: invalid integer address in gs->last_st: SUCCESS
+[verify_goose_sv.pointer_dereference.55] line 175 dereference failure: pointer NULL in gs->last_sq: SUCCESS
+[verify_goose_sv.pointer_dereference.56] line 175 dereference failure: pointer invalid in gs->last_sq: SUCCESS
+[verify_goose_sv.pointer_dereference.57] line 175 dereference failure: deallocated dynamic object in gs->last_sq: SUCCESS
+[verify_goose_sv.pointer_dereference.58] line 175 dereference failure: dead object in gs->last_sq: SUCCESS
+[verify_goose_sv.pointer_dereference.59] line 175 dereference failure: pointer outside object bounds in gs->last_sq: SUCCESS
+[verify_goose_sv.pointer_dereference.60] line 175 dereference failure: invalid integer address in gs->last_sq: SUCCESS
+
+/home/kami/net-guard/tests/formal/cbmc_net_proof.c function verify_gtpu_bounds
+[verify_gtpu_bounds.pointer_dereference.1] line 52 dereference failure: pointer NULL in *out_is_embb: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.2] line 52 dereference failure: pointer invalid in *out_is_embb: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.3] line 52 dereference failure: deallocated dynamic object in *out_is_embb: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.4] line 52 dereference failure: dead object in *out_is_embb: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.5] line 52 dereference failure: pointer outside object bounds in *out_is_embb: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.6] line 52 dereference failure: invalid integer address in *out_is_embb: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.7] line 53 dereference failure: pointer NULL in *out_port: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.8] line 53 dereference failure: pointer invalid in *out_port: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.9] line 53 dereference failure: deallocated dynamic object in *out_port: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.10] line 53 dereference failure: dead object in *out_port: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.11] line 53 dereference failure: pointer outside object bounds in *out_port: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.12] line 53 dereference failure: invalid integer address in *out_port: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.13] line 58 dereference failure: pointer NULL in buf[(signed long int)0]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.14] line 58 dereference failure: pointer invalid in buf[(signed long int)0]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.15] line 58 dereference failure: deallocated dynamic object in buf[(signed long int)0]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.16] line 58 dereference failure: dead object in buf[(signed long int)0]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.17] line 58 dereference failure: pointer outside object bounds in buf[(signed long int)0]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.18] line 58 dereference failure: invalid integer address in buf[(signed long int)0]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.19] line 61 dereference failure: pointer NULL in buf[(signed long int)1]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.20] line 61 dereference failure: pointer invalid in buf[(signed long int)1]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.21] line 61 dereference failure: deallocated dynamic object in buf[(signed long int)1]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.22] line 61 dereference failure: dead object in buf[(signed long int)1]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.23] line 61 dereference failure: pointer outside object bounds in buf[(signed long int)1]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.24] line 61 dereference failure: invalid integer address in buf[(signed long int)1]: SUCCESS
+[verify_gtpu_bounds.overflow.1] line 65 arithmetic overflow on unsigned + in (unsigned long int)8u + (size_t)payload_len: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.25] line 74 dereference failure: pointer NULL in *out_is_embb: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.26] line 74 dereference failure: pointer invalid in *out_is_embb: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.27] line 74 dereference failure: deallocated dynamic object in *out_is_embb: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.28] line 74 dereference failure: dead object in *out_is_embb: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.29] line 74 dereference failure: pointer outside object bounds in *out_is_embb: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.30] line 74 dereference failure: invalid integer address in *out_is_embb: SUCCESS
+[verify_gtpu_bounds.overflow.2] line 81 arithmetic overflow on unsigned + in cursor + (unsigned long int)4u: SUCCESS
+[verify_gtpu_bounds.overflow.3] line 84 arithmetic overflow on unsigned + in cursor + (unsigned long int)3u: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.31] line 84 dereference failure: pointer NULL in buf[(signed long int)(cursor + (unsigned long int)3u)]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.32] line 84 dereference failure: pointer invalid in buf[(signed long int)(cursor + (unsigned long int)3u)]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.33] line 84 dereference failure: deallocated dynamic object in buf[(signed long int)(cursor + (unsigned long int)3u)]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.34] line 84 dereference failure: dead object in buf[(signed long int)(cursor + (unsigned long int)3u)]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.35] line 84 dereference failure: pointer outside object bounds in buf[(signed long int)(cursor + (unsigned long int)3u)]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.36] line 84 dereference failure: invalid integer address in buf[(signed long int)(cursor + (unsigned long int)3u)]: SUCCESS
+[verify_gtpu_bounds.overflow.4] line 85 arithmetic overflow on unsigned + in cursor + (unsigned long int)4u: SUCCESS
+[verify_gtpu_bounds.overflow.10] line 88 arithmetic overflow on signed + in ext_idx + 1: SUCCESS
+[verify_gtpu_bounds.overflow.5] line 89 arithmetic overflow on unsigned + in cursor + (unsigned long int)4u: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.37] line 92 dereference failure: pointer NULL in buf[(signed long int)cursor]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.38] line 92 dereference failure: pointer invalid in buf[(signed long int)cursor]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.39] line 92 dereference failure: deallocated dynamic object in buf[(signed long int)cursor]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.40] line 92 dereference failure: dead object in buf[(signed long int)cursor]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.41] line 92 dereference failure: pointer outside object bounds in buf[(signed long int)cursor]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.42] line 92 dereference failure: invalid integer address in buf[(signed long int)cursor]: SUCCESS
+[verify_gtpu_bounds.overflow.6] line 96 arithmetic overflow on unsigned * in (size_t)ext_units * (unsigned long int)4u: SUCCESS
+[verify_gtpu_bounds.overflow.7] line 97 arithmetic overflow on unsigned + in cursor + ext_bytes: SUCCESS
+[verify_gtpu_bounds.overflow.8] line 100 arithmetic overflow on unsigned + in cursor + ext_bytes: SUCCESS
+[verify_gtpu_bounds.overflow.9] line 100 arithmetic overflow on unsigned - in (cursor + ext_bytes) - (unsigned long int)1u: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.43] line 100 dereference failure: pointer NULL in buf[(signed long int)((cursor + ext_bytes) - (unsigned long int)1u)]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.44] line 100 dereference failure: pointer invalid in buf[(signed long int)((cursor + ext_bytes) - (unsigned long int)1u)]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.45] line 100 dereference failure: deallocated dynamic object in buf[(signed long int)((cursor + ext_bytes) - (unsigned long int)1u)]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.46] line 100 dereference failure: dead object in buf[(signed long int)((cursor + ext_bytes) - (unsigned long int)1u)]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.47] line 100 dereference failure: pointer outside object bounds in buf[(signed long int)((cursor + ext_bytes) - (unsigned long int)1u)]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.48] line 100 dereference failure: invalid integer address in buf[(signed long int)((cursor + ext_bytes) - (unsigned long int)1u)]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.49] line 111 dereference failure: pointer NULL in ip[(signed long int)0]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.50] line 111 dereference failure: pointer invalid in ip[(signed long int)0]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.51] line 111 dereference failure: deallocated dynamic object in ip[(signed long int)0]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.52] line 111 dereference failure: dead object in ip[(signed long int)0]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.53] line 111 dereference failure: pointer outside object bounds in ip[(signed long int)0]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.54] line 111 dereference failure: invalid integer address in ip[(signed long int)0]: SUCCESS
+[verify_gtpu_bounds.overflow.11] line 112 arithmetic overflow on unsigned + in cursor + (unsigned long int)20u: SUCCESS
+[verify_gtpu_bounds.overflow.12] line 113 arithmetic overflow on unsigned * in (size_t)((unsigned int)ip[(signed long int)0] & 0xFu) * (unsigned long int)4u: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.55] line 114 dereference failure: pointer NULL in ip[(signed long int)9]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.56] line 114 dereference failure: pointer invalid in ip[(signed long int)9]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.57] line 114 dereference failure: deallocated dynamic object in ip[(signed long int)9]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.58] line 114 dereference failure: dead object in ip[(signed long int)9]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.59] line 114 dereference failure: pointer outside object bounds in ip[(signed long int)9]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.60] line 114 dereference failure: invalid integer address in ip[(signed long int)9]: SUCCESS
+[verify_gtpu_bounds.overflow.13] line 115 arithmetic overflow on unsigned + in cursor + ihl: SUCCESS
+[verify_gtpu_bounds.overflow.14] line 115 arithmetic overflow on unsigned + in cursor + ihl + (unsigned long int)4u: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.61] line 117 dereference failure: pointer NULL in *out_port: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.62] line 117 dereference failure: pointer invalid in *out_port: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.63] line 117 dereference failure: deallocated dynamic object in *out_port: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.64] line 117 dereference failure: dead object in *out_port: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.65] line 117 dereference failure: pointer outside object bounds in *out_port: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.66] line 117 dereference failure: invalid integer address in *out_port: SUCCESS
+[verify_gtpu_bounds.overflow.15] line 122 arithmetic overflow on unsigned + in cursor + (unsigned long int)44u: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.67] line 123 dereference failure: pointer NULL in ip[(signed long int)6]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.68] line 123 dereference failure: pointer invalid in ip[(signed long int)6]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.69] line 123 dereference failure: deallocated dynamic object in ip[(signed long int)6]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.70] line 123 dereference failure: dead object in ip[(signed long int)6]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.71] line 123 dereference failure: pointer outside object bounds in ip[(signed long int)6]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.72] line 123 dereference failure: invalid integer address in ip[(signed long int)6]: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.73] line 126 dereference failure: pointer NULL in *out_port: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.74] line 126 dereference failure: pointer invalid in *out_port: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.75] line 126 dereference failure: deallocated dynamic object in *out_port: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.76] line 126 dereference failure: dead object in *out_port: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.77] line 126 dereference failure: pointer outside object bounds in *out_port: SUCCESS
+[verify_gtpu_bounds.pointer_dereference.78] line 126 dereference failure: invalid integer address in *out_port: SUCCESS
+
+/home/kami/net-guard/tests/formal/cbmc_net_proof.c function verify_itch
+[verify_itch.pointer_dereference.1] line 185 dereference failure: pointer NULL in buf[(signed long int)0]: SUCCESS
+[verify_itch.pointer_dereference.2] line 185 dereference failure: pointer invalid in buf[(signed long int)0]: SUCCESS
+[verify_itch.pointer_dereference.3] line 185 dereference failure: deallocated dynamic object in buf[(signed long int)0]: SUCCESS
+[verify_itch.pointer_dereference.4] line 185 dereference failure: dead object in buf[(signed long int)0]: SUCCESS
+[verify_itch.pointer_dereference.5] line 185 dereference failure: pointer outside object bounds in buf[(signed long int)0]: SUCCESS
+[verify_itch.pointer_dereference.6] line 185 dereference failure: invalid integer address in buf[(signed long int)0]: SUCCESS
+
+/home/kami/net-guard/tests/formal/cbmc_net_proof.c function verify_oran_e2
+[verify_oran_e2.pointer_dereference.1] line 205 dereference failure: pointer NULL in buf[(signed long int)0]: SUCCESS
+[verify_oran_e2.pointer_dereference.2] line 205 dereference failure: pointer invalid in buf[(signed long int)0]: SUCCESS
+[verify_oran_e2.pointer_dereference.3] line 205 dereference failure: deallocated dynamic object in buf[(signed long int)0]: SUCCESS
+[verify_oran_e2.pointer_dereference.4] line 205 dereference failure: dead object in buf[(signed long int)0]: SUCCESS
+[verify_oran_e2.pointer_dereference.5] line 205 dereference failure: pointer outside object bounds in buf[(signed long int)0]: SUCCESS
+[verify_oran_e2.pointer_dereference.6] line 205 dereference failure: invalid integer address in buf[(signed long int)0]: SUCCESS
+[verify_oran_e2.pointer_dereference.7] line 205 dereference failure: pointer NULL in buf[(signed long int)1]: SUCCESS
+[verify_oran_e2.pointer_dereference.8] line 205 dereference failure: pointer invalid in buf[(signed long int)1]: SUCCESS
+[verify_oran_e2.pointer_dereference.9] line 205 dereference failure: deallocated dynamic object in buf[(signed long int)1]: SUCCESS
+[verify_oran_e2.pointer_dereference.10] line 205 dereference failure: dead object in buf[(signed long int)1]: SUCCESS
+[verify_oran_e2.pointer_dereference.11] line 205 dereference failure: pointer outside object bounds in buf[(signed long int)1]: SUCCESS
+[verify_oran_e2.pointer_dereference.12] line 205 dereference failure: invalid integer address in buf[(signed long int)1]: SUCCESS
+[verify_oran_e2.pointer_dereference.13] line 205 dereference failure: pointer NULL in buf[(signed long int)1]: SUCCESS
+[verify_oran_e2.pointer_dereference.14] line 205 dereference failure: pointer invalid in buf[(signed long int)1]: SUCCESS
+[verify_oran_e2.pointer_dereference.15] line 205 dereference failure: deallocated dynamic object in buf[(signed long int)1]: SUCCESS
+[verify_oran_e2.pointer_dereference.16] line 205 dereference failure: dead object in buf[(signed long int)1]: SUCCESS
+[verify_oran_e2.pointer_dereference.17] line 205 dereference failure: pointer outside object bounds in buf[(signed long int)1]: SUCCESS
+[verify_oran_e2.pointer_dereference.18] line 205 dereference failure: invalid integer address in buf[(signed long int)1]: SUCCESS
+
+/home/kami/net-guard/tests/formal/cbmc_net_proof.c function verify_pqc_tls
+[verify_pqc_tls.pointer_dereference.1] line 213 dereference failure: pointer NULL in buf[(signed long int)0]: SUCCESS
+[verify_pqc_tls.pointer_dereference.2] line 213 dereference failure: pointer invalid in buf[(signed long int)0]: SUCCESS
+[verify_pqc_tls.pointer_dereference.3] line 213 dereference failure: deallocated dynamic object in buf[(signed long int)0]: SUCCESS
+[verify_pqc_tls.pointer_dereference.4] line 213 dereference failure: dead object in buf[(signed long int)0]: SUCCESS
+[verify_pqc_tls.pointer_dereference.5] line 213 dereference failure: pointer outside object bounds in buf[(signed long int)0]: SUCCESS
+[verify_pqc_tls.pointer_dereference.6] line 213 dereference failure: invalid integer address in buf[(signed long int)0]: SUCCESS
+[verify_pqc_tls.pointer_dereference.7] line 213 dereference failure: pointer NULL in buf[(signed long int)1]: SUCCESS
+[verify_pqc_tls.pointer_dereference.8] line 213 dereference failure: pointer invalid in buf[(signed long int)1]: SUCCESS
+[verify_pqc_tls.pointer_dereference.9] line 213 dereference failure: deallocated dynamic object in buf[(signed long int)1]: SUCCESS
+[verify_pqc_tls.pointer_dereference.10] line 213 dereference failure: dead object in buf[(signed long int)1]: SUCCESS
+[verify_pqc_tls.pointer_dereference.11] line 213 dereference failure: pointer outside object bounds in buf[(signed long int)1]: SUCCESS
+[verify_pqc_tls.pointer_dereference.12] line 213 dereference failure: invalid integer address in buf[(signed long int)1]: SUCCESS
+[verify_pqc_tls.pointer_dereference.13] line 216 dereference failure: pointer NULL in buf[(signed long int)5]: SUCCESS
+[verify_pqc_tls.pointer_dereference.14] line 216 dereference failure: pointer invalid in buf[(signed long int)5]: SUCCESS
+[verify_pqc_tls.pointer_dereference.15] line 216 dereference failure: deallocated dynamic object in buf[(signed long int)5]: SUCCESS
+[verify_pqc_tls.pointer_dereference.16] line 216 dereference failure: dead object in buf[(signed long int)5]: SUCCESS
+[verify_pqc_tls.pointer_dereference.17] line 216 dereference failure: pointer outside object bounds in buf[(signed long int)5]: SUCCESS
+[verify_pqc_tls.pointer_dereference.18] line 216 dereference failure: invalid integer address in buf[(signed long int)5]: SUCCESS
+[verify_pqc_tls.overflow.1] line 219 arithmetic overflow on unsigned + in i + (unsigned long int)1u: SUCCESS
+[verify_pqc_tls.overflow.2] line 219 arithmetic overflow on unsigned + in i + 1ul: SUCCESS
+[verify_pqc_tls.unwind.0] line 219 unwinding assertion loop 0: SUCCESS
+
+** 0 of 247 failed (1 iterations)
+VERIFICATION SUCCESSFUL
+<end of output>
+Test time =   0.32 sec
+----------------------------------------------------------
+Test Passed.
+"TestCbmcNetFormal" end time: Dec 31 00:23 +0330
+"TestCbmcNetFormal" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/12 Testing: TestZ3NetFormal
+12/12 Test: TestZ3NetFormal
+Command: "/home/kami/sentinel-docs/.docs_venv/bin/python3" "/home/kami/net-guard/tests/formal/z3_net_proof.py"
+Directory: /home/kami/net-guard/build
+"TestZ3NetFormal" start time: Dec 31 00:23 +0330
+Output:
+----------------------------------------------------------
+[PASS] Z3 L4 Proof (GtpuPfcpValidator_SliceIsolation_BitVector): UNSAT (universally verified)
+[PASS] Z3 L4 Proof (GooseSvL2Validator_Monotonicity_BitVector): UNSAT (universally verified)
+[PASS] Z3 L4 Proof (ItchMdpValidator_OrderCollar_BitVector): UNSAT (universally verified)
+[PASS] Z3 L4 Proof (OranE2_And_PqcTls_Downgrade_BitVector): UNSAT (universally verified)
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"TestZ3NetFormal" end time: Dec 31 00:23 +0330
+"TestZ3NetFormal" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 31 00:23 +0330

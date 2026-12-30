@@ -24,3 +24,7 @@ add_test([=[TestAryoNetCentury]=] "/home/kami/net-guard/build/aryo-net" "verify-
 set_tests_properties([=[TestAryoNetCentury]=] PROPERTIES  _BACKTRACE_TRIPLES "/home/kami/net-guard/CMakeLists.txt;249;add_test;/home/kami/net-guard/CMakeLists.txt;0;")
 add_test([=[TestAryoNetOnnx]=] "/home/kami/net-guard/build/aryo-net" "verify-onnx")
 set_tests_properties([=[TestAryoNetOnnx]=] PROPERTIES  _BACKTRACE_TRIPLES "/home/kami/net-guard/CMakeLists.txt;250;add_test;/home/kami/net-guard/CMakeLists.txt;0;")
+add_test([=[TestCbmcNetFormal]=] "/usr/bin/cbmc" "-DCB_FORMAL_CBMC=1" "/home/kami/net-guard/tests/formal/cbmc_net_proof.c" "--bounds-check" "--pointer-check" "--signed-overflow-check" "--unsigned-overflow-check" "--undefined-shift-check" "--unwind" "66" "--unwinding-assertions")
+set_tests_properties([=[TestCbmcNetFormal]=] PROPERTIES  _BACKTRACE_TRIPLES "/home/kami/net-guard/CMakeLists.txt;259;add_test;/home/kami/net-guard/CMakeLists.txt;0;")
+add_test([=[TestZ3NetFormal]=] "/home/kami/sentinel-docs/.docs_venv/bin/python3" "/home/kami/net-guard/tests/formal/z3_net_proof.py")
+set_tests_properties([=[TestZ3NetFormal]=] PROPERTIES  _BACKTRACE_TRIPLES "/home/kami/net-guard/CMakeLists.txt;275;add_test;/home/kami/net-guard/CMakeLists.txt;0;")
