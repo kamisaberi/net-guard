@@ -248,3 +248,32 @@ install(FILES ${CMAKE_CURRENT_BINARY_DIR}/net_guard.pc
 
 add_test(NAME TestAryoNetCentury COMMAND $<TARGET_FILE:aryo-net> verify-century)
 add_test(NAME TestAryoNetOnnx COMMAND $<TARGET_FILE:aryo-net> verify-onnx)
+
+
+# --- L4 Formal Verification CTest Targets (CBMC + Z3) ---
+find_program(CBMC_BIN cbmc)
+find_program(Z3_BIN z3)
+find_package(Python3 COMPONENTS Interpreter QUIET)
+
+if(CBMC_BIN)
+    add_test(
+        NAME TestCbmcNetFormal
+        COMMAND ${CBMC_BIN}
+            -DCB_FORMAL_CBMC=1
+            ${CMAKE_CURRENT_SOURCE_DIR}/tests/formal/cbmc_net_proof.c
+            --bounds-check
+            --pointer-check
+            --signed-overflow-check
+            --unsigned-overflow-check
+            --undefined-shift-check
+            --unwind 66
+            --unwinding-assertions
+    )
+endif()
+
+if(Z3_BIN AND Python3_FOUND)
+    add_test(
+        NAME TestZ3NetFormal
+        COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/tests/formal/z3_net_proof.py
+    )
+endif()
