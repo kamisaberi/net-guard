@@ -142,6 +142,15 @@ target_link_libraries(bench_latency PRIVATE
     -Wl,--as-needed
 )
 
+add_executable(bench_apples_to_apples benchmarks/bench_apples_to_apples.cpp)
+target_link_libraries(bench_apples_to_apples PRIVATE
+    net_guard
+    -Wl,--no-as-needed
+    ${BLACKBOX_LIB}
+    ${XINFER_LIB}
+    -Wl,--as-needed
+)
+
 enable_testing()
 
 add_executable(test_gtpu_slice tests/test_gtpu_slice.cpp)
